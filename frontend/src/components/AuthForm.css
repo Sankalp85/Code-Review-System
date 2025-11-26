@@ -1,0 +1,135 @@
+/* AuthForm Component - Clean UI Dashboard Style */
+
+.auth-container {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8eeff, #f4f7ff);
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+}
+
+.auth-box {
+  width: 420px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.auth-box h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #1a1a1a;
+}
+
+.auth-box p {
+  color: #4a6cf7;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+/* Toggle Buttons */
+.auth-toggle {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.auth-toggle button {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 10px;
+  border: 1.8px solid #d4d8e6;
+  background: #f5f7ff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.25s ease;
+  font-weight: 500;
+}
+
+.auth-toggle button.active {
+  background: #4a6cf7;
+  color: #fff;
+  border-color: #4a6cf7;
+  box-shadow: 0 4px 12px rgba(74, 108, 247, 0.3);
+}
+
+.auth-toggle button:hover:not(.active) {
+  background: #e8ecff;
+}
+
+/* Input Fields */
+.auth-input {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.auth-input label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.auth-input input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1.8px solid #d3d6e5;
+  font-size: 15px;
+  transition: border 0.25s ease, box-shadow 0.25s ease;
+}
+
+.auth-input input:focus {
+  border-color: #4a6cf7;
+  box-shadow: 0 0 0 3px rgba(74, 108, 247, 0.18);
+  outline: none;
+}
+
+/* Error Message */
+.auth-error {
+  color: #ff4e4e;
+  font-size: 14px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+/* Submit Button */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  background: #4a6cf7;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.auth-btn:hover {
+  background: #3a54d9;
+}
+
+.auth-btn:disabled {
+  background: #9bb2ff;
+  cursor: not-allowed;
+}
+
+.auth-btn:active {
+  transform: scale(0.97);
+}
